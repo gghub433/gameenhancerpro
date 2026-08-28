@@ -1,0 +1,9 @@
+{
+  "version": "5.2.0",
+  "build": 520,
+  "download_url": "https://github.com/gghub433/gameenhancerpro/releases/download/v5.2.0/GameEnhancerPro.exe",
+  "sha256": "53602a6db072edbc9c4793cc82710069ac2f610dd9c1b5db5d65f5027891e92c",
+  "changelog": "v5.2 - Secure auto-update, digital signature, i18n, themes",
+  "min_build": 0,
+  "signature": "9baXzG6Ds0Vt/er2spRoVAgK9I0TDMeXLN0ULzuHqAAON+AdPHWLZd0m7BZ9/nH4Z+AYzd8hHCj8i93jBfgKCA=="
+}
